@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : 127.0.0.1:3308
--- Généré le : ven. 22 mai 2026 à 12:58
+-- Généré le : mer. 10 juin 2026 à 19:19
 -- Version du serveur :  5.7.31
 -- Version de PHP : 7.4.9
 
@@ -44,8 +44,8 @@ CREATE TABLE IF NOT EXISTS `candidat` (
 --
 
 INSERT INTO `candidat` (`id`, `nom`, `prenom`, `email`, `mot_de_passe`, `date_inscription`) VALUES
-(1, 'Sawadogo', 'Abdel Walid', 'abdelsawadogo06@gmail.com', '$2y$10$9Oa0m.MCMu29Nu/rbL7DhOT90IbcihxNlyMgzvM3VyLA1I.JKO6Yi', '2026-05-21 23:46:27'),
-(2, 'Zou', 'Assanou Béranger', 'zouassanouberanger@gmail.com', '$2y$10$wl.gMPYjTBwscJpMM9D0Y.gxIlDWvPL051wtQ17k71r4l/MJDCr7a', '2026-05-22 01:02:51');
+(1, 'Sawadogo', 'Abdel Walid', 'abdelsawadogo06@gmail.com', '$2y$10$L/I5wzxDT3yLAzCWkPn57.2cH9P8jNqku8WZY03mV6pb7knFdoa6m', '2026-05-21 23:46:27'),
+(2, 'Zou', 'Assanou Béranger', 'zouassanouberanger@gmail.com', '$2y$10$L/I5wzxDT3yLAzCWkPn57.2cH9P8jNqku8WZY03mV6pb7knFdoa6m', '2026-05-22 01:02:51');
 
 -- --------------------------------------------------------
 
@@ -63,7 +63,14 @@ CREATE TABLE IF NOT EXISTS `commandes` (
   `montant` float NOT NULL,
   `date_commande` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8;
+
+--
+-- Déchargement des données de la table `commandes`
+--
+
+INSERT INTO `commandes` (`id`, `nom_client`, `produit`, `quantite`, `prix_unitaire`, `montant`, `date_commande`) VALUES
+(7, 'Sawadogo Abdel Walid', 'Sujet d\'Informatique Technique - Session Principale', 7, 8000, 56000, '2026-05-22 20:57:36');
 
 -- --------------------------------------------------------
 
